@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>⚡ KuRuMi ChaT API</title>
+<title>⚡ ShAdOw ChaT API</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet"/>
 <style>
   :root {
@@ -288,7 +288,7 @@
 <div class="container">
 
   <div class="header">
-    <div class="logo"><span>⚡</span> KuRuMi<br/>ChaT API</div>
+    <div class="logo"><span>⚡</span> ShAdOw<br/>ChaT API</div>
     <div class="status-badge"><span class="dot"></span> ONLINE</div>
     <div class="tagline">Fastest Simi Chat API for Messenger Bots</div>
   </div>
@@ -300,68 +300,68 @@
     <div class="card post">
       <div class="card-top">
         <span class="method POST">POST</span>
-        <span class="endpoint-path">/api/kurumi</span>
+        <span class="endpoint-path">/api/shadow</span>
       </div>
       <div class="card-desc">Main chat reply — send a message, get a bot response</div>
       <div class="card-body">body: { text: "hello", style: 2 }</div>
-      <button class="copy-btn" onclick="copyUrl(this, '/api/kurumi')">📋 Copy URL</button>
+      <button class="copy-btn" onclick="copyUrl(this, '/api/shadow')">📋 Copy URL</button>
     </div>
 
     <div class="card post">
       <div class="card-top">
         <span class="method POST">POST</span>
-        <span class="endpoint-path">/api/kurumi/teach</span>
+        <span class="endpoint-path">/api/shadow/teach</span>
       </div>
       <div class="card-desc">Teach new response — adds to the custom database</div>
       <div class="card-body">body: { trigger, responses, userID }</div>
-      <button class="copy-btn" onclick="copyUrl(this, '/api/kurumi/teach')">📋 Copy URL</button>
+      <button class="copy-btn" onclick="copyUrl(this, '/api/shadow/teach')">📋 Copy URL</button>
     </div>
 
     <div class="card delete">
       <div class="card-top">
         <span class="method DELETE">DELETE</span>
-        <span class="endpoint-path">/api/kurumi/remove</span>
+        <span class="endpoint-path">/api/shadow/remove</span>
       </div>
       <div class="card-desc">Remove response — delete by trigger and index</div>
       <div class="card-body">body: { trigger, index }</div>
-      <button class="copy-btn" onclick="copyUrl(this, '/api/kurumi/remove')">📋 Copy URL</button>
+      <button class="copy-btn" onclick="copyUrl(this, '/api/shadow/remove')">📋 Copy URL</button>
     </div>
 
     <div class="card get">
       <div class="card-top">
         <span class="method GET">GET</span>
-        <span class="endpoint-path">/api/kurumi/list</span>
+        <span class="endpoint-path">/api/shadow/list</span>
       </div>
       <div class="card-desc">List recent triggers and total count</div>
-      <div class="card-body">GET /api/kurumi/list
-GET /api/kurumi/list/all  → teacher leaderboard</div>
-      <button class="copy-btn" onclick="copyUrl(this, '/api/kurumi/list')">📋 Copy URL</button>
+      <div class="card-body">GET /api/shadow/list
+GET /api/shadow/list/all  → teacher leaderboard</div>
+      <button class="copy-btn" onclick="copyUrl(this, '/api/shadow/list')">📋 Copy URL</button>
     </div>
 
     <div class="card put">
       <div class="card-top">
         <span class="method PUT">PUT</span>
-        <span class="endpoint-path">/api/kurumi/edit</span>
+        <span class="endpoint-path">/api/shadow/edit</span>
       </div>
       <div class="card-desc">Edit existing trigger — replace all responses</div>
       <div class="card-body">body: { oldTrigger, newResponse }</div>
-      <button class="copy-btn" onclick="copyUrl(this, '/api/kurumi/edit')">📋 Copy URL</button>
+      <button class="copy-btn" onclick="copyUrl(this, '/api/shadow/edit')">📋 Copy URL</button>
     </div>
 
     <div class="card get">
       <div class="card-top">
         <span class="method GET">GET</span>
-        <span class="endpoint-path">/api/kurumi/msg</span>
+        <span class="endpoint-path">/api/shadow/msg</span>
       </div>
       <div class="card-desc">Search triggers by keyword</div>
-      <div class="card-body">GET /api/kurumi/msg?userMessage=hello</div>
-      <button class="copy-btn" onclick="copyUrl(this, '/api/kurumi/msg')">📋 Copy URL</button>
+      <div class="card-body">GET /api/shadow/msg?userMessage=hello</div>
+      <button class="copy-btn" onclick="copyUrl(this, '/api/shadow/msg')">📋 Copy URL</button>
     </div>
 
   </div>
 
   <div class="footer">
-    Built with ⚡ by <strong>N1SA9</strong> &nbsp;•&nbsp; Powered by MongoDB + Vercel
+    Built with ⚡ by <strong>Rocky</strong> &nbsp;•&nbsp; Powered by MongoDB + Vercel
   </div>
 
 </div>
