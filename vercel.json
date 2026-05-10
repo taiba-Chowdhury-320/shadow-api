@@ -1,13 +1,13 @@
 {
   "version": 2,
   "routes": [
-    { "src": "/api/kurumi/teach", "dest": "/api/kurumi/teach.js" },
-    { "src": "/api/kurumi/remove", "dest": "/api/kurumi/remove.js" },
-    { "src": "/api/kurumi/list/all", "dest": "/api/kurumi/list.js" },
-    { "src": "/api/kurumi/list", "dest": "/api/kurumi/list.js" },
-    { "src": "/api/kurumi/edit", "dest": "/api/kurumi/edit.js" },
-    { "src": "/api/kurumi/msg", "dest": "/api/kurumi/msg.js" },
-    { "src": "/api/kurumi", "dest": "/api/kurumi/index.js" },
+    { "src": "/api/shadow/teach", "dest": "/api/shadow/teach.js" },
+    { "src": "/api/shadow/remove", "dest": "/api/shadow/remove.js" },
+    { "src": "/api/shadow/list/all", "dest": "/api/shadow/list.js" },
+    { "src": "/api/shadow/list", "dest": "/api/shadow/list.js" },
+    { "src": "/api/shadow/edit", "dest": "/api/shadow/edit.js" },
+    { "src": "/api/shadow/msg", "dest": "/api/shadow/msg.js" },
+    { "src": "/api/shadow", "dest": "/api/shadow/index.js" },
     { "src": "/", "dest": "/index.html" }
   ]
 }
