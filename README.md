@@ -1,4 +1,4 @@
-# ⚡ KuRuMi ChaT API
+# ⚡ Shadow ChaT API
 
 Fastest Simi Chat API for Messenger Bots — built with Node.js + MongoDB, deployed on Vercel.
 
@@ -13,19 +13,19 @@ Fastest Simi Chat API for Messenger Bots — built with Node.js + MongoDB, deplo
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| POST | `/api/kurumi` | Main chat reply |
-| POST | `/api/kurumi/teach` | Teach new response |
-| DELETE | `/api/kurumi/remove` | Remove a response |
-| GET | `/api/kurumi/list` | List triggers |
-| GET | `/api/kurumi/list/all` | Teacher leaderboard |
-| PUT | `/api/kurumi/edit` | Edit a trigger |
-| GET | `/api/kurumi/msg` | Search triggers |
+| POST | `/api/shadow` | Main chat reply |
+| POST | `/api/shadow/teach` | Teach new response |
+| DELETE | `/api/shadow/remove` | Remove a response |
+| GET | `/api/shadow/list` | List triggers |
+| GET | `/api/shadow/list/all` | Teacher leaderboard |
+| PUT | `/api/shadow/edit` | Edit a trigger |
+| GET | `/api/shadow/msg` | Search triggers |
 
 ## Usage in GoatBot
 
 Change your bot's API URL to point to your deployed Vercel URL.
-Replace `/api/hinata` with `/api/kurumi` in the bot command file.
+Replace `/api/rocky` with `/api/shadow` in the bot command file.
 
 ## Author
 
-**N1SA9**
+**Rocky**
