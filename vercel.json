@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/api/kurumi/teach", "dest": "/api/kurumi/teach.js" },
+    { "src": "/api/kurumi/remove", "dest": "/api/kurumi/remove.js" },
+    { "src": "/api/kurumi/list/all", "dest": "/api/kurumi/list.js" },
+    { "src": "/api/kurumi/list", "dest": "/api/kurumi/list.js" },
+    { "src": "/api/kurumi/edit", "dest": "/api/kurumi/edit.js" },
+    { "src": "/api/kurumi/msg", "dest": "/api/kurumi/msg.js" },
+    { "src": "/api/kurumi", "dest": "/api/kurumi/index.js" },
+    { "src": "/", "dest": "/index.html" }
+  ]
+}
