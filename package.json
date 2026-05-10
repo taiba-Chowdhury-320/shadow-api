@@ -1,7 +1,7 @@
 {
-  "name": "kurumi-chat-api",
+  "name": "shadow-chat-api",
   "version": "1.0.0",
-  "description": "KuRuMi Chat API - Fastest Simi Chat API for Messenger Bots",
+  "description": "Shadow Chat API - Fastest Simi Chat API for Messenger Bots",
   "main": "index.js",
   "scripts": {
     "dev": "vercel dev",
